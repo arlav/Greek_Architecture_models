@@ -1,0 +1,9 @@
+{
+ "_note": "Google Maps 3D URL fragment @lat,lon,{a}a,35y,{h}h,{t}t : (lat,lon) = CAMERA ground position, a = camera altitude a.s.l. in metres, h = compass heading of the view, t = tilt from nadir. Imagery (c) Google, Airbus, Maxar - reference only, not redistributed.",
+ "g3d_a_h095_t40.png": {"lat": 40.6241146, "lon": 22.9528957, "a": 194, "h": 95.06, "t": 39.5},
+ "g3d_b_h211_t54.png": {"lat": 40.6260906, "lon": 22.9572107, "a": 228, "h": 211.13, "t": 54.1},
+ "g3d_c_h298_t49.png": {"lat": 40.6236146, "lon": 22.9567411, "a": 107, "h": 297.56, "t": 49.39},
+ "g3d_d_h021_t33_closeup.png": {"lat": 40.6233603, "lon": 22.954748, "a": 91, "h": 20.63, "t": 32.81},
+ "g3d_e_h100_t48.png": {"lat": 40.6243245, "lon": 22.9535388, "a": 117, "h": 100.31, "t": 47.61},
+ "g3d_f_h189_t42.png": {"lat": 40.6253458, "lon": 22.9552926, "a": 128, "h": 189.38, "t": 42.03}
+}
