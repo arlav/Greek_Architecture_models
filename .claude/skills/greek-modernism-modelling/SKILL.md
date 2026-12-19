@@ -17,6 +17,9 @@ user for Google Maps 3-D / aerial screenshots if only plans exist) - plans canno
 bays and roof functions as parameters**, and you QA with `scripts/check_roof_levels.py` plus camera-matched renders (`scripts/g3d_camera.py`,
 `scripts/compare_g3d.py`). A model that is right in plan and flat in section is a failed model (Krokos v2: plans 0.4 m, roofs all within 4 m).
 
+**Sketch-only sources** (no measured drawings): after the tectonic spec go one step further to `tectonic-grammar` (vocabulary, rules, metrics,
+kernel `tectonic-grammar/scripts/tgrammar.py`); worked example `kavouri-sketch-tectonics` (Zenetos).
+
 ## 0b. Rules that save the most time
 
 1. **A published plan sheet beats everything else. Register it before you model.** The first Krokos model was built from a

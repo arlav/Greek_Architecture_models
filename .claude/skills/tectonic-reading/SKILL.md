@@ -43,6 +43,11 @@ which pieces, in which hierarchy*. An LLM that extrudes footprints produces a pl
 * Repeated roof elements (monitors, lanterns) show the structural module: count them per bar and divide into the plan length.
 * Resolution limits: tree cover, mesh smoothing and missing undersides - mark anything you cannot see [A].
 
+## From spec to grammar (when the source is a sketch or the idea matters more than the measurements)
+If the building is known by an *idea* (cantilever, fold, blade column) rather than dimensioned drawings, do not hand-model it: encode the spec as a
+grammar - vocabulary, rules, parameters with [S]/[P]/[A] tags, expression metrics - see `tectonic-grammar`; worked example `kavouri-sketch-tectonics`.
+State which elements carry *meaning* (e.g. columns = verticality, cantilever = floating) and give each a number the checker can test.
+
 ## What "adapt the modelling" means in code
 * Express height as **tiers** (`TIER = {"link": 3.8, "gallery": 4.6, "room": 6.2, "hall": 8.0, ...}`) assigned per zone, never one global height.
 * Express repeating elements as **bays** (`bay = L / round(L / module)`), derived from the plan length, not fixed counts.
